@@ -1,0 +1,3 @@
+- name: Intentionally fail build
+        run: expr 1 / 0
+
